@@ -27,7 +27,7 @@ export const newsSlider = createSlice({
         {
           id: 90002,
           image: "/img/news1.jpg",
-          create_at: "21.12.2025",
+          create_at: "2025-05-05T19:14:00.000Z",
           title_ru:
             "ТОРЖЕСТВЕННОЕ ОТМЕЧАНИЕ ГОДОВЩИНЫ СОЗДАНИЯ ВООРУЖЕННЫХ СИЛ В ТНУ",
           title_en:
@@ -45,7 +45,7 @@ export const newsSlider = createSlice({
         {
           id: 90003,
           image: "/img/news1.jpg",
-          create_at: "21.12.2025",
+          create_at: "2025-05-05T19:14:00.000Z",
           title_ru:
             "ТОРЖЕСТВЕННОЕ ОТМЕЧАНИЕ ГОДОВЩИНЫ СОЗДАНИЯ ВООРУЖЕННЫХ СИЛ В ТНУ",
           title_en:
@@ -65,6 +65,7 @@ export const newsSlider = createSlice({
 
     loading: false,
     error: false,
+    isUploy: false,
   },
   reducers: {
     addImage: (state) => {
@@ -79,6 +80,7 @@ export const newsSlider = createSlice({
       builder.addCase(getNews.fulfilled, (state, action) => {
         state.loading = false;
         state.error = false;
+        state.isUploy = true;
         state.data = action.payload;
       }),
       builder.addCase(getNews.rejected, (state) => {

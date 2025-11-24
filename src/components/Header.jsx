@@ -222,7 +222,12 @@ export default function Header() {
           </li>
 
           <li>
-            <a href="#">{t("header.nav_ahbor")}</a>
+            <Link
+              to={"/news"}
+              className={pathname.includes("/news") ? "active" : ""}
+            >
+              {t("header.nav_ahbor")}
+            </Link>
           </li>
         </ul>
       </nav>
@@ -415,7 +420,9 @@ export default function Header() {
           </li>
 
           <li>
-            <a href="#">{t("header.nav_ahbor")}</a>
+            <a href="#" className={pathname.includes("/news") ? "active" : ""}>
+              {t("header.nav_ahbor")}
+            </a>
           </li>
           <li className="contact_nav">
             <a href="#">{t("header.elom")}</a>

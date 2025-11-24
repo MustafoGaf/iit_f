@@ -1,0 +1,23 @@
+import { lazy } from "react";
+
+export const Home = lazy(() => import("./Home"));
+export const About = lazy(() => import("./About"));
+export const Admin = lazy(() => import("./Admin"));
+export const AdminNews = lazy(() => import("./AdminNews"));
+export const AdminSlider = lazy(() => import("./AdminSlider"));
+export const Confrensiya = lazy(() => import("./Confrensiya"));
+export const Director = lazy(() => import("./Director"));
+export const Directors = lazy(() => import("./Directors"));
+export const Fizika = lazy(() => import("./Fizika"));
+export const HimiyaGlitserin = lazy(() => import("./HimiyaGlitserin"));
+export const Istoriya = lazy(() => import("./Istoriya"));
+export const Login = lazy(() => import("./Login"));
+export const Loihaho = lazy(() => import("./Loihaho"));
+export const Muhosibot = lazy(() => import("./Muhosibot"));
+export const Muovin = lazy(() => import("./Muovin"));
+export const NanoTech = lazy(() => import("./NanoTech"));
+export const NewsPage = lazy(() => import("./NewsPage"));
+export const NotFound = lazy(() => import("./NotFound"));
+export const ShuroiOlimon = lazy(() => import("./ShuroiOlimon"));
+export const Sider = lazy(() => import("./Sider"));
+export const NewsPageById = lazy(() => import("./NewsPageById"));

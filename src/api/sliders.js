@@ -7,6 +7,9 @@ export const getSliders = createAsyncThunk(
     try {
       const response = await fetch(API + "/sliders");
       const data = await response.json();
+      if (!response.ok) {
+        return thunkAPI.rejectWithValue(error);
+      }
       return data;
     } catch (error) {
       return thunkAPI.rejectWithValue(error);
@@ -20,6 +23,9 @@ export const getNews = createAsyncThunk(
     try {
       const response = await fetch(API + "/news");
       const data = await response.json();
+      if (!response.ok) {
+        return thunkAPI.rejectWithValue(error);
+      }
       return data;
     } catch (error) {
       return thunkAPI.rejectWithValue(error);

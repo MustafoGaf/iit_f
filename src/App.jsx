@@ -1,26 +1,33 @@
 import { BrowserRouter, Route, Routes } from "react-router";
-import MainLayout from "./layout/MainLayout";
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Director from "./pages/Director";
-import AdminLayout from "./layout/AdminLayout";
-import Admin from "./pages/Admin";
-import Login from "./pages/Login";
-import { useDispatch } from "react-redux";
 import { useEffect } from "react";
+import MainLayout from "./layout/MainLayout";
+
+import AdminLayout from "./layout/AdminLayout";
+
+import { useDispatch } from "react-redux";
 import { getNews, getSliders } from "./api/sliders";
-import AdminSlider from "./pages/AdminSlider";
-import Muovin from "./pages/Muovin";
-import NanoTech from "./pages/NanoTech";
-import Fizika from "./pages/Fizika";
-import HimiyaGlitserin from "./pages/HimiyaGlitserin";
-import Directors from "./pages/Directors";
-import ShuroiOlimon from "./pages/ShuroiOlimon";
-import Loihaho from "./pages/Loihaho";
-import Istoriya from "./pages/Istoriya";
-import AdminNews from "./pages/AdminNews";
-import Confrensiya from "./pages/Confrensiya";
-import Muhosibot from "./pages/Muhosibot";
+import {
+  About,
+  Admin,
+  AdminNews,
+  AdminSlider,
+  Confrensiya,
+  Director,
+  Directors,
+  Fizika,
+  HimiyaGlitserin,
+  Home,
+  Istoriya,
+  Login,
+  Loihaho,
+  Muhosibot,
+  Muovin,
+  NanoTech,
+  NewsPage,
+  ShuroiOlimon,
+  NotFound,
+  NewsPageById,
+} from "./pages";
 
 function App() {
   const dispatch = useDispatch();
@@ -60,11 +67,17 @@ function App() {
         <Route path="/shubaho/" element={<MainLayout />}>
           <Route path="muhosibot" element={<Muhosibot />} />
         </Route>
+        <Route path="/news/" element={<MainLayout />}>
+          <Route index element={<NewsPage />} />
+          <Route path=":id" element={<NewsPageById />} />
+        </Route>
         <Route path="/admin/" element={<AdminLayout />}>
           <Route index element={<Admin />} />
           <Route path="slider" element={<AdminSlider />} />
           <Route path="news" element={<AdminNews />} />
         </Route>
+
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );

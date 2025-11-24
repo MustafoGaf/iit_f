@@ -78,6 +78,7 @@ nav ul {
   justify-content: center;
   list-style: none;
   padding: 0;
+  margin: 0;
 }
 
 nav ul li {
@@ -409,6 +410,9 @@ footer img {
     flex-direction: column;
     gap: 20px;
   }
+  .ul_list {
+    margin: 0;
+  }
   footer img {
     width: 100px;
   }
@@ -450,6 +454,11 @@ footer img {
     width: 100% !important;
     position: unset !important;
     background-color: #167e7ee0;
+  }
+}
+@media (max-width: 660px) {
+  .container {
+    padding: 0 10px;
   }
 }
 @media (max-width: 460px) {
@@ -928,4 +937,77 @@ footer img {
   display: flex;
   gap: 20px;
   list-style-type: none;
+}
+/* страница новостей */
+.news-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.news-page .news-container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+
+.news-page .news-hero {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  height: 500px;
+}
+
+.news-page .news-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.news-page .news-date {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 25px;
+}
+
+.news-page .news-description {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.8;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+  .news-page .news-title {
+    font-size: 22px;
+  }
+
+  .news-page .news-description {
+    font-size: 15px;
+  }
+}
+.news-page .not-found {
+  max-width: 600px;
+  margin: 100px auto;
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.news-page .not-found h1 {
+  font-size: 26px;
+  color: #d32f2f;
+  margin-bottom: 16px;
+}
+
+.news-page .not-found p {
+  font-size: 16px;
+  color: #555;
 }
